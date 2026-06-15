@@ -1,0 +1,40 @@
+body {
+    margin: 20px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    border: 3px solid #993955;
+    margin: 0 5px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background-color: #f79ad3;
+    color: #993955;
+    border-bottom: 3px solid #993955;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px;
+}
+
+.card:hover {
+    box-shadow: 10px 10px 20px;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
